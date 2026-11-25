@@ -180,7 +180,7 @@ test('default error icon (BrokenImageIcon) is shown when errorIcon is true', asy
 		expect(iconWrapper).not.toBeNull();
 		const svgIcon = iconWrapper?.querySelector('svg');
 		expect(svgIcon).not.toBeNull();
-		// Both of error icon and progressbar are svg, so we need to check the role
+		// Both of error icon and progressbar are SVG, so we need to check the role
 		expect(svgIcon?.role).not.toBe('progressbar');
 	});
 });
